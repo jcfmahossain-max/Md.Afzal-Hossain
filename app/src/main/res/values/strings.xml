@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">SKS Lalpur</string>
+    <string name="brand_header">SKS LALPUR · বকেয়া আদায় রিপোর্ট</string>
+    <string name="brand_subtitle">SKS Foundation · লালপুর শাখা · নাটোর এরিয়া · পাবনা জোন · রাজশাহী ডিভিশন</string>
+    <string name="default_report_title">শাখাভিত্তিক চলতি বকেয়া আদায়</string>
+    <string name="default_date_from">17/12/2026</string>
+    <string name="default_date_to">17/01/2027</string>
+
+    <string name="nav_summary">সারসংক্ষেপ</string>
+    <string name="nav_sheet">আদায় ছক</string>
+    <string name="nav_workers">কর্মী</string>
+    <string name="nav_backup">ব্যাকআপ</string>
+
+    <string name="kpi_opening">মোট প্রাথমিক বকেয়া</string>
+    <string name="kpi_collected">সর্বমোট আদায়</string>
+    <string name="kpi_remaining">অবশিষ্ট বকেয়া</string>
+    <string name="kpi_rate">আদায়ের হার</string>
+
+    <string name="action_add_worker">কর্মী যোগ</string>
+    <string name="action_add_date">তারিখ যোগ</string>
+    <string name="action_export_csv">Excel/CSV ডাউনলোড</string>
+    <string name="action_share_csv">CSV শেয়ার করুন</string>
+    <string name="action_backup">ব্যাকআপ নিন</string>
+    <string name="action_restore">ব্যাকআপ ফেরত নিন</string>
+    <string name="action_print_pdf">প্রিন্ট / PDF</string>
+    <string name="action_reset_all">সব তথ্য মুছুন</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_edit">সম্পাদনা</string>
+
+    <string name="local_storage_note">কর্মীর নাম ও শুরুর বকেয়া লিখুন। প্রতিদিনের আদায়ের ঘরে টাকা লিখলেই মোট আদায়, অবশিষ্ট বকেয়া ও আদায়ের হার স্বয়ংক্রিয়ভাবে হিসাব হবে। তথ্য এই ফোনেই অফলাইনে সংরক্ষিত থাকবে। নিয়মিত ব্যাকআপ রাখুন।</string>
+    <string name="sheet_note">দৈনিক তারিখের কলাম যোগ/বাদ দেওয়া যাবে। যেকোনো ঘরে ট্যাপ করে সহজেই টাকা এন্ট্রি করুন।</string>
+</resources>

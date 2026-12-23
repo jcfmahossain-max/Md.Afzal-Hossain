@@ -1,0 +1,6 @@
+{
+  "name": "SKS Lalpur",
+  "description": "লালপুর শাখার চলতি বকেয়া আদায় রিপোর্ট, কর্মীভিত্তিক আদায় ছক, Excel/CSV এক্সপোর্ট, ব্যাকআপ ও প্রিন্ট/PDF অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
