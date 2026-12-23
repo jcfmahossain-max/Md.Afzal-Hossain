@@ -1,3 +1,5 @@
+
+
 name: Build SKS Lalpur APK
 
 on:
@@ -24,12 +26,16 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses || true
+        run: |
+          mkdir -p "$ANDROID_HOME/licenses"
+          yes | sdkmanager --licenses || true
+          sdkmanager --update
+          yes | sdkmanager --licenses || true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "9.3.1"
+          gradle-version: "8.14.3"
 
       - name: Prepare debug keystore
         run: |
